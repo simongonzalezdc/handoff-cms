@@ -1,6 +1,12 @@
 # Handoff CMS
 
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE) [![Status: Active V1](https://img.shields.io/badge/status-active_v1-00FFE6.svg)](#what-this-is)
+
 > Apache-2.0 open-core governance monorepo for agent-proposable, human-approved content handoff between agency teams and the host websites they maintain.
+
+**TL;DR:** Handoff CMS is a self-hostable, Apache-2.0 content-governance monorepo (API, CLI, MCP, Handoff Beat web app) where AI agents propose and preview edits while humans keep sole approval, publish, and rollback authority.
+
+[What this is](#what-this-is) · [Who this is for](#who-this-is-for--pick-one-path) · [Quick start](#quick-start) · [FAQ](#faq) · [Versión en español](#handoff-cms-en-español)
 
 [Versión en español](#handoff-cms-en-español) · Further below.
 
@@ -269,3 +275,25 @@ Apache License, Versión 2.0. Ver [`LICENSE`](LICENSE). El núcleo Apache-2.0 ag
 El repositorio canónico es **Forgejo**: <https://git.kyanitelabs.tech/simon/handoff-cms>.
 
 El repositorio público de GitHub es un **espejo**: <https://github.com/simongonzalezdc/handoff-cms>. Las superficies de descubrimiento en este README y en el árbol `docs/` etiquetan la URL de GitHub como espejo; los cambios fluyen desde Forgejo hacia afuera.
+
+<!-- s-plus-geo:start -->
+
+## FAQ
+
+### What is Handoff CMS?
+
+Handoff CMS is an Apache-2.0 open-core governance monorepo for agency teams, maintainers, and AI agents. Unlike traditional marketing CMS platforms that own the canonical site database, Handoff CMS leaves every canonical content byte on the host website and owns only the governed handoff projection: proposals, previews, human approvals, audit trails, and rollback.
+
+### Can an AI agent or MCP client approve or publish changes?
+
+No. Service and MCP identities can read, analyze, propose, and preview, while human operators retain exclusive approval, apply, publish, and rollback authority.
+
+### What is the current maturity status?
+
+Handoff CMS is an active V1 open-core monorepo on `main` (2026) with one reference adapter (Cerafica). A second independent adapter and external accessibility participant validation remain explicitly scoped for v1.1 — see [docs/evidence/limitations.md](docs/evidence/limitations.md) and [docs/evidence/verification.md](docs/evidence/verification.md).
+
+### How do I contribute?
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) and ship matching English and Spanish documentation updates in the same pull request (the repo enforces a same-PR EN/ES zero-lag gate via `pnpm docs:check`). Canonical development lives on [Forgejo](https://git.kyanitelabs.tech/simon/handoff-cms) and mirrors to [GitHub](https://github.com/simongonzalezdc/handoff-cms).
+
+<!-- s-plus-geo:end -->
